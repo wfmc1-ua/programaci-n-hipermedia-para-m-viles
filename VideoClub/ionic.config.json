@@ -1,0 +1,7 @@
+{
+  "name": "VideoClub",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
