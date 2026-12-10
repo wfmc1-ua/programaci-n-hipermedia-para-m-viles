@@ -10,4 +10,16 @@ export const routes: Routes = [
     redirectTo: 'home',
     pathMatch: 'full',
   },
+  {
+    path: 'autor',
+    loadComponent: () => import('./autor/autor.page').then((m) => m.AutorPage),
+  },
+  {
+    path: 'portfolio',
+    loadComponent: () => import('./portfolio/portfolio.page').then((m) => m.PortfolioPage),
+  },
+  {
+    path: 'videoclub',
+    loadComponent: () => import('./videoclub/videoclub.page').then((m) => m.VideoclubPage),
+  },
 ];
