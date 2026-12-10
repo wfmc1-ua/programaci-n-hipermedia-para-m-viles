@@ -1,16 +1,14 @@
-import { Component, OnInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms';
-import { IonContent, IonHeader, IonTitle, IonToolbar } from '@ionic/angular';
+import { Component } from '@angular/core';
+
+import { IonContent, IonHeader, IonTitle, IonToolbar,IonList, IonItem,IonLabel, IonNote } from '@ionic/angular';
 
 @Component({
   selector: 'app-portfolio',
   templateUrl: './portfolio.page.html',
   styleUrls: ['./portfolio.page.scss'],
-  imports: [IonContent, IonHeader, IonTitle, IonToolbar, CommonModule, FormsModule],
+  imports: [IonContent, IonHeader, IonTitle, IonToolbar,IonList,IonItem,IonLabel, IonNote ],
 })
-export class PortfolioPage implements OnInit {
+export class PortfolioPage {
   constructor() {}
 
-  ngOnInit() {}
 }

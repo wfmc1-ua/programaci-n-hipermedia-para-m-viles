@@ -1,10 +1,28 @@
 <ion-header [translucent]="true">
-  <ion-toolbar>
+  <ion-toolbar color="primary">
     <ion-title> Inicio </ion-title>
   </ion-toolbar>
 </ion-header>
 
 <ion-content class="ion-padding" [fullscreen]="true">
- <h1>Inicio</h1>
-  <p>Contenido de ejemplo para la página de Inicio.</p>
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Bienvenido a ¡Videoclub!</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <p>¡Videoclub! es una aplicación desarrollada con Ionic. Para acceder a la gestión del videoclub, haz clic en el siguiente botón:</p>
+      <ion-button routerLink="/videoclub">Acceso a Videoclub</ion-button>
+    </ion-card-content>
+  </ion-card>
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Información sobre el Autor</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <p>Aplicación desarrollada por Wesley Murillo Castro.</p>
+      <ion-button routerLink="/autor">consultar información</ion-button>
+    </ion-card-content>
+  </ion-card>
 </ion-content>

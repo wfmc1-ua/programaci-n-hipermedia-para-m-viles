@@ -1,10 +1,31 @@
 <ion-header [translucent]="true">
-  <ion-toolbar>
+  <ion-toolbar color="primary">
     <ion-title>Portfolio</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content class="ion-padding" [fullscreen]="true">
- <h1>Portfolio</h1>
-  <p>Contenido de ejemplo para la página del Portfolio.</p>
+<ion-content  [fullscreen]="true">
+ <ion-list>
+    <ion-item href="https://example.com/project1" target="_blank">
+      <ion-label>
+        <h2>Bestiario</h2>
+        <p>enciclopedia de monstruos con estética de libro antiguo, en SwiftUI.</p>
+      </ion-label>
+      <ion-note slot="end">Noviembre 2026</ion-note>
+    </ion-item>
+    <ion-item href="https://example.com/project2" target="_blank">
+      <ion-label>
+        <h2>Privati</h2>
+        <p>Pchat cifrado entre móviles sin Internet, en Kotlin y Jetpack Compose.</p>
+      </ion-label>
+      <ion-note slot="end">Octubre 2026</ion-note>
+    </ion-item>
+    <ion-item href="https://example.com/project3" target="_blank">
+      <ion-label>
+        <h2>Vitapet</h2>
+        <p>mascota virtual que evoluciona con tu actividad física, en Kotlin Multiplatform..</p>
+      </ion-label>
+      <ion-note slot="end">Febrero 2026</ion-note>
+    </ion-item>
+ </ion-list>
 </ion-content>
