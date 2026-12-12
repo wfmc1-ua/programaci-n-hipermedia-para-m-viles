@@ -1,5 +1,8 @@
 <ion-header [translucent]="true">
   <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+    <ion-back-button defaultHref="/home"></ion-back-button>
+  </ion-buttons>
     <ion-title>Videoclub</ion-title>
   </ion-toolbar>
 </ion-header>
@@ -7,7 +10,7 @@
 <ion-content  [fullscreen]="true">
 <ion-list>
   @for (pelicula of peliculas; track pelicula.title) {
-    <ion-item button detail>
+    <ion-item button (click)="verPaginaDetalle(1)">
       <ion-thumbnail slot="start">
         <img [src]="'/assets/posters/' + pelicula.poster" [alt]="pelicula.title" loading="lazy" decoding="async">
       </ion-thumbnail>

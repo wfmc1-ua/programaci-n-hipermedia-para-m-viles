@@ -1,22 +1,17 @@
-import { Component } from '@angular/core';
-import { IonContent, IonHeader, IonTitle, IonToolbar, IonList, IonThumbnail, IonItem,IonLabel  } from '@ionic/angular';
+import { Component, OnInit, OnDestroy } from '@angular/core';
+import { IonContent, IonHeader, IonTitle, IonToolbar, IonList, IonThumbnail, IonItem,IonLabel,IonButtons, IonBackButton } from '@ionic/angular';
+import { Router } from '@angular/router';
+import { Pelicula } from '../model/pelicula';
 
-interface Pelicula {
-  title: string;
-  year: string;
-  director: string;
-  poster: string;
-  synopsis: string;
-}
 @Component({
   selector: 'app-videoclub',
   templateUrl: './videoclub.page.html',
   styleUrls: ['./videoclub.page.scss'],
-  imports: [IonContent, IonHeader, IonTitle, IonToolbar, IonList, IonThumbnail, IonItem, IonLabel],
+  imports: [IonContent, IonHeader, IonTitle, IonToolbar, IonList, IonThumbnail, IonItem, IonLabel, IonButtons, IonBackButton],
 })
 
 
-export class VideoclubPage  {
+export class VideoclubPage implements OnInit, OnDestroy {
   peliculas: Pelicula[] = [
     {
       "title": "El padrino",
@@ -54,7 +49,36 @@ export class VideoclubPage  {
       "synopsis": "Acusado del asesinato de su mujer, Andrew Dufresne (Tim Robbins), tras ser condenado a cadena perpetua, es enviado a la cárcel de Shawshank. Con el paso de los años conseguirá ganarse la confianza del director del centro y el respeto de sus compañeros de prisión, especialmente de Red (Morgan Freeman), el jefe de la mafia de los sobornos."
     }
   ]
-  constructor() {}
+  constructor(private router: Router) {}
 
+  // Navega a la página detalle pasándole el id de la película en la URL (/detalle/1)
+  verPaginaDetalle(id: number): void {
+    this.router.navigate(['/detalle', id]);
+  }
 
+  // --- Ciclo de vida de Angular ---
+  ngOnInit() {
+    console.log('ngOnInit VideoclubPage');
+  }
+
+  ngOnDestroy() {
+    console.log('ngOnDestroy VideoclubPage');
+  }
+
+  // --- Ciclo de vida de Ionic ---
+  ionViewWillEnter() {
+    console.log('ionViewWillEnter VideoclubPage');
+  }
+
+  ionViewDidEnter() {
+    console.log('ionViewDidEnter VideoclubPage');
+  }
+
+  ionViewWillLeave() {
+    console.log('ionViewWillLeave VideoclubPage');
+  }
+
+  ionViewDidLeave() {
+    console.log('ionViewDidLeave VideoclubPage');
+  }
 }

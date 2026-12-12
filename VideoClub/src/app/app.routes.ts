@@ -22,4 +22,8 @@ export const routes: Routes = [
     path: 'videoclub',
     loadComponent: () => import('./videoclub/videoclub.page').then((m) => m.VideoclubPage),
   },
+  {
+    path: 'detalle/:id',
+    loadComponent: () => import('./detalle/detalle.page').then((m) => m.DetallePage),
+  },
 ];
