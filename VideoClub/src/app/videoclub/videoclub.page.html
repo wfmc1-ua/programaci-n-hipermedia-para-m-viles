@@ -4,7 +4,19 @@
   </ion-toolbar>
 </ion-header>
 
-<ion-content class="ion-padding" [fullscreen]="true">
- <h1>Videoclub</h1>
-  <p>Contenido de ejemplo para la página del Videoclub.</p>
+<ion-content  [fullscreen]="true">
+<ion-list>
+  @for (pelicula of peliculas; track pelicula.title) {
+    <ion-item button detail>
+      <ion-thumbnail slot="start">
+        <img [src]="'/assets/posters/' + pelicula.poster" [alt]="pelicula.title" loading="lazy" decoding="async">
+      </ion-thumbnail>
+      <ion-label>
+        <h2> {{ pelicula.title }}</h2>
+        <p><strong>Director:</strong> {{ pelicula.director }}</p>
+        <p><strong>Año:</strong> {{ pelicula.year }} </p>
+      </ion-label>
+    </ion-item>
+  }
+</ion-list>
 </ion-content>
